@@ -1,0 +1,216 @@
+/* ================= HOME ================= */
+
+.home-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+/* HERO */
+.home-hero {
+  background-size: cover;
+  background-position: center;
+  padding: 6rem 2rem;
+  color: var(--color-white);
+  text-align: center;
+}
+
+.home-hero__content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.home-hero__quote {
+  margin: 2rem 0;
+  font-style: italic;
+}
+
+/* BUTTON */
+.home-button {
+  display: inline-block;
+  background: var(--color-primary);
+  color: var(--color-text);
+  padding: 0.7rem 1.5rem;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.home-button--dark {
+  background: var(--color-black);
+  color: var(--color-white);
+}
+
+/* PRODUCTS */
+
+/* ================= PRODUCTS ================= */
+
+.home-products {
+  padding: 4rem 2rem;
+}
+
+.home-products__list {
+  margin-top: 2rem;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem; /* Espaçamento entre os cards */
+}
+
+.home-products__item {
+  text-align: center;
+  padding: 1.5rem;
+  border-radius: 12px;
+  background: #fff;
+  border: 1px solid #eee;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+/* Hover do card */
+.home-products__item:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Imagem do produto */
+.home-products__image {
+  width: 100%;
+  height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+}
+
+.home-products__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.home-products__item:hover img {
+  transform: scale(1.08); /* Zoom suave na imagem */
+}
+
+/* Título do produto */
+.home-products__item h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.home-products__item p {
+  font-size: 0.9rem;
+  color: var(--color-text);
+  line-height: 1.5;
+}
+
+/* Responsivo */
+@media (max-width: 1024px) {
+  .home-products__list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .home-products__image {
+    height: 160px;
+  }
+}
+
+@media (max-width: 768px) {
+  .home-products__list {
+    grid-template-columns: 1fr;
+  }
+  .home-products__image {
+    height: 140px;
+  }
+  .home-products__item {
+    padding: 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .home-products__image {
+    height: 120px;
+  }
+}
+
+/* ================= QUALIDADE ================= */
+.home-quality {
+  padding: 6rem 2rem; 
+  background-color: var(--color-bg); 
+}
+
+.home-quality__list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem; /* espaçamento maior entre os cards */
+  list-style: none;
+  padding: 0;
+  margin: 2rem 0 0 0;
+}
+
+.home-quality__item {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.home-quality__item h3 {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+  color: var(--color-text);
+}
+
+.home-quality__item p {
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--color-text);
+}
+
+/* efeito ao passar o mouse */
+.home-quality__item:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* ================= CTA ================= */
+
+.home-cta {
+  margin-top: 2.5rem;
+  text-align: center;
+}
+
+.home-cta p {
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  font-weight: bold;
+  color: var(--color-text);
+}
+
+.home-cta .home-button {
+  display: inline-block;
+  background: var(--color-primary-dark);
+  color: var(--color-white);
+  padding: 0.7rem 1.5rem;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.home-cta .home-button:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
