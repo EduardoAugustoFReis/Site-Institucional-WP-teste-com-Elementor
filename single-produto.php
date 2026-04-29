@@ -4,6 +4,11 @@
 
   <section class="product-single__wrapper container">
 
+    <a href="<?php echo esc_url(get_post_type_archive_link('produto')); ?>" class="back-button">
+      Voltar
+    </a>
+
+
     <?php if (have_posts()) : while (have_posts()) : the_post(); ?>
 
         <?php

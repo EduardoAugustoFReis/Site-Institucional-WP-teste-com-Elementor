@@ -42,6 +42,13 @@
 				</a>
 			</div>
 
+			<!-- BOTÃO HAMBURGER -->
+			<button class="menu-toggle" aria-label="Abrir menu">
+				<span></span>
+				<span></span>
+				<span></span>
+			</button>
+
 			<!-- MENU -->
 			<nav class="header-nav" aria-label="Menu principal">
 

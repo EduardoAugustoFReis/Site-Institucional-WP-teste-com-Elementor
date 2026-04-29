@@ -77,6 +77,17 @@ function starter_theme_enqueue_assets()
       file_exists($products_path) ? filemtime($products_path) : null
     );
   }
+
+  // JS do menu mobile
+  $script_path = get_template_directory() . '/assets/js/menu.js';
+
+  wp_enqueue_script(
+    'starter-theme-menu',
+    get_template_directory_uri() . '/assets/js/menu.js',
+    [],
+    file_exists($script_path) ? filemtime($script_path) : null,
+    true
+  );
 }
 
 add_action('wp_enqueue_scripts', 'starter_theme_enqueue_assets');
@@ -89,12 +100,13 @@ function starter_register_cpt_produtos()
 {
   register_post_type('produto', [
     'labels' => [
-      'name' => 'Produtos',
-      'singular_name' => 'Produto',
+      'name' => 'Cardápio',
+      'singular_name' => 'Item do Cardápio',
     ],
+    'description' => 'Confira nosso cardápio completo',
     'public' => true,
     'has_archive' => true,
-    'rewrite' => ['slug' => 'produtos'],
+    'rewrite' => ['slug' => 'cardapio'],
     'supports' => ['title', 'editor', 'thumbnail'],
     'menu_icon' => 'dashicons-cart',
     'show_in_rest' => true, // importante
